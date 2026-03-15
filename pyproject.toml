@@ -1,0 +1,19 @@
+[project]
+name = "samsound"
+version = "0.1.0"
+description = "SAM8905 DSP interpreter, voice controller, and sound editor"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+]
+
+[project.optional-dependencies]
+editor = [
+    "dearpygui>=1.9",
+    "mido",
+    "python-rtmidi",
+    "pyyaml",
+]
+
+[project.scripts]
+samsound-editor = "samsound.editor.app:main"
